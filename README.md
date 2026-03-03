@@ -94,7 +94,7 @@ RAG-FOR-BEGINNERS/
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/RAG-FOR-BEGINNERS.git
+git clone https://github.com/Subhaga2000/RAG-FOR-BEGINNERS.git
 cd RAG-FOR-BEGINNERS
 ```
 
