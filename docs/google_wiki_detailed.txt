@@ -1,0 +1,31 @@
+Google (Alphabet Inc.)
+
+Google is an American multinational technology company that focuses on internet-related
+services and products, including search engines, online advertising, cloud computing,
+software, hardware, and artificial intelligence. The company was founded in September
+1998 by Larry Page and Sergey Brin while they were doctoral students at Stanford University.
+
+History:
+Google began as a research project called "BackRub," which analyzed relationships between
+websites. The PageRank algorithm became the foundation of Google Search. Over the years,
+Google expanded rapidly through product launches and acquisitions, including YouTube,
+DoubleClick, Android, and DeepMind.
+
+Products and Services:
+Google Search remains the most widely used search engine in the world. Other major
+products include Gmail, Google Maps, Google Chrome, Google Drive, Google Docs, Google Meet,
+and Google Photos. Android powers billions of mobile devices globally.
+
+Business Model:
+Google earns most of its revenue through advertising via Google Ads. Advertisers bid
+to display ads across search results, YouTube, and partner websites. Google Cloud
+is a growing revenue segment serving enterprises worldwide.
+
+Technology and AI:
+Google is a leader in artificial intelligence research, contributing to machine learning,
+natural language processing, and computer vision. TensorFlow is one of its major AI tools.
+The company operates massive global data centers.
+
+Corporate Structure:
+In 2015, Google became a subsidiary of Alphabet Inc., allowing other experimental ventures
+like Waymo, Verily, and Calico to operate independently.

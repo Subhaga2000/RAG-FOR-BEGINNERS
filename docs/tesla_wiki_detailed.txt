@@ -1,0 +1,25 @@
+Tesla, Inc.
+
+Tesla, Inc. is an American electric vehicle and clean energy company headquartered in
+Austin, Texas. It was founded in 2003 and focuses on sustainable transportation and energy.
+
+History:
+Tesla was founded by Martin Eberhard and Marc Tarpenning and later joined by Elon Musk.
+The company released its first vehicle, the Roadster, in 2008, proving electric vehicles
+could be high-performance.
+
+Products:
+Tesla manufactures electric vehicles including Model S, Model 3, Model X, and Model Y.
+The company also develops energy products such as Powerwall, Powerpack, and Megapack.
+
+Technology:
+Tesla is known for battery innovation, electric drivetrains, and autonomous driving
+software. Its Autopilot system uses cameras, sensors, and AI models trained on real-world
+driving data.
+
+Manufacturing:
+Tesla operates Gigafactories in the United States, China, and Europe, producing vehicles,
+batteries, and energy systems at scale.
+
+Mission:
+Tesla’s mission is to accelerate the world’s transition to sustainable energy.

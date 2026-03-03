@@ -1,0 +1,23 @@
+Amazon.com, Inc.
+
+Amazon.com, Inc. is an American multinational technology company specializing in e-commerce,
+cloud computing, digital streaming, and artificial intelligence.
+
+History:
+Founded in 1994 by Jeff Bezos, Amazon started as an online bookstore and expanded into
+a global marketplace offering millions of products.
+
+Services:
+Amazon operates Amazon Marketplace, Prime, Prime Video, Kindle, and Alexa. Amazon Web
+Services (AWS) provides cloud computing infrastructure worldwide.
+
+Business Operations:
+Amazon runs a massive logistics and fulfillment network, including warehouses, delivery
+stations, and last-mile delivery services.
+
+Technology:
+Amazon invests heavily in AI, automation, robotics, and recommendation systems.
+AWS offers machine learning and AI services to enterprises.
+
+Corporate Culture:
+Amazon emphasizes customer obsession, operational excellence, and long-term thinking.
